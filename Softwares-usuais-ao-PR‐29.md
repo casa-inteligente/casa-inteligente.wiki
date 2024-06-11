@@ -1,0 +1,1 @@
+# Software para a geração de ofícios, memorando e temos de recebimentos.
